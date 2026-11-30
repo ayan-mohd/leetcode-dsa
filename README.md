@@ -186,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0279-perfect-squares) |
+| [0547-number-of-provinces](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0547-number-of-provinces) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -218,10 +219,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0547-number-of-provinces) |
 | [0997-find-the-town-judge](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1791-find-center-of-star-graph) |
 ## Matrix
 |  |
 | ------- |
 | [0766-toeplitz-matrix](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0766-toeplitz-matrix) |
+## Depth-First Search
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0547-number-of-provinces) |
+## Union-Find
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
