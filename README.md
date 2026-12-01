@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0624-maximum-distance-in-arrays](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0624-maximum-distance-in-arrays) |
+| [0695-max-area-of-island](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0733-flood-fill) |
 | [0766-toeplitz-matrix](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0766-toeplitz-matrix) |
 | [0997-find-the-town-judge](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0997-find-the-town-judge) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0279-perfect-squares](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0279-perfect-squares) |
 | [0547-number-of-provinces](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0733-flood-fill) |
 | [1971-find-if-path-exists-in-graph](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1971-find-if-path-exists-in-graph) |
 ## Knapsack Problem
@@ -229,17 +231,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0695-max-area-of-island](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0733-flood-fill) |
 | [0766-toeplitz-matrix](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0766-toeplitz-matrix) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0733-flood-fill) |
 | [1971-find-if-path-exists-in-graph](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0695-max-area-of-island) |
 | [1971-find-if-path-exists-in-graph](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
