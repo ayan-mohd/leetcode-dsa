@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0542-01-matrix](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0542-01-matrix) |
 | [0624-maximum-distance-in-arrays](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0624-maximum-distance-in-arrays) |
 | [0695-max-area-of-island](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0733-flood-fill) |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0279-perfect-squares) |
 | [0300-longest-increasing-subsequence](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
+| [0542-01-matrix](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0542-01-matrix) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1547-minimum-cost-to-cut-a-stick) |
 ## Trie
 |  |
@@ -190,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0200-number-of-islands) |
 | [0279-perfect-squares](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0279-perfect-squares) |
+| [0542-01-matrix](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0733-flood-fill) |
@@ -234,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0733-flood-fill) |
 | [0766-toeplitz-matrix](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0766-toeplitz-matrix) |
