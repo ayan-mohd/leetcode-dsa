@@ -5,11 +5,9 @@ public:
         if(i >= n){
             return 0;
         }
-
         if(dp[i][p+1] != -1){
             return dp[i][p+1];
         }
-
         int pick = 0;
         if(p == -1 || nums[p] < nums[i]){
             pick = 1 + fxn(nums, i+1, i, dp);
@@ -22,6 +20,5 @@ public:
         int n = nums.size();
         vector<vector<int>> dp(n, vector<int>(n+1, -1));
         return fxn(nums, 0, -1, dp);
-        
     }
 };
