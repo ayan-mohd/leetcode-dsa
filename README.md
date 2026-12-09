@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0204-count-primes) |
 | [0279-perfect-squares](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0279-perfect-squares) |
+| [0326-power-of-three](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0367-valid-perfect-square) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -269,4 +270,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0695-max-area-of-island) |
 | [1971-find-if-path-exists-in-graph](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1971-find-if-path-exists-in-graph) |
+## Recursion
+|  |
+| ------- |
+| [0326-power-of-three](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0326-power-of-three) |
 <!---LeetCode Topics End-->
