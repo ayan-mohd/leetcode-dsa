@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0322-coin-change) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0486-predict-the-winner](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0486-predict-the-winner) |
 | [0542-01-matrix](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0542-01-matrix) |
 | [0624-maximum-distance-in-arrays](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0624-maximum-distance-in-arrays) |
 | [0695-max-area-of-island](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0695-max-area-of-island) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0367-valid-perfect-square](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0367-valid-perfect-square) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0486-predict-the-winner](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0486-predict-the-winner) |
 | [0869-reordered-power-of-2](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0869-reordered-power-of-2) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1352-product-of-the-last-k-numbers) |
@@ -153,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0322-coin-change](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0322-coin-change) |
+| [0486-predict-the-winner](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0486-predict-the-winner) |
 | [0542-01-matrix](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0542-01-matrix) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1547-minimum-cost-to-cut-a-stick) |
 ## Trie
@@ -194,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Game Theory
 |  |
 | ------- |
+| [0486-predict-the-winner](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0486-predict-the-winner) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1561-maximum-number-of-coins-you-can-get) |
 ## Counting
 |  |
@@ -276,8 +280,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0326-power-of-three](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0342-power-of-four) |
+| [0486-predict-the-winner](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0486-predict-the-winner) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0342-power-of-four](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0342-power-of-four) |
+## Minimax
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0486-predict-the-winner) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0486-predict-the-winner) |
 <!---LeetCode Topics End-->
