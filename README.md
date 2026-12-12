@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0204-count-primes) |
+| [0231-power-of-two](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0231-power-of-two) |
 | [0279-perfect-squares](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0279-perfect-squares) |
 | [0326-power-of-three](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0342-power-of-four) |
@@ -283,12 +284,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0342-power-of-four) |
 | [0486-predict-the-winner](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0486-predict-the-winner) |
 ## Bit Manipulation
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0342-power-of-four) |
 ## Minimax
 |  |
