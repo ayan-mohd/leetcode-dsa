@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0205-isomorphic-strings) |
 | [1436-destination-city](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1436-destination-city) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
+| [1844-replace-all-digits-with-characters](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1844-replace-all-digits-with-characters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ayan-mohd/leetcode-dsa/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/ayan-mohd/leetcode-dsa/tree/master/2409-count-days-spent-together) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ayan-mohd/leetcode-dsa/tree/master/3884-first-matching-character-from-both-ends) |
