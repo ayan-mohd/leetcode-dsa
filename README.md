@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3364-minimum-positive-sum-subarray](https://github.com/ayan-mohd/leetcode-dsa/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ayan-mohd/leetcode-dsa/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ayan-mohd/leetcode-dsa/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ayan-mohd/leetcode-dsa/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/ayan-mohd/leetcode-dsa/tree/master/3842-toggle-light-bulbs) |
 | [3912-valid-elements-in-an-array](https://github.com/ayan-mohd/leetcode-dsa/tree/master/3912-valid-elements-in-an-array) |
 | [3996-even-number-of-knight-moves](https://github.com/ayan-mohd/leetcode-dsa/tree/master/3996-even-number-of-knight-moves) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0486-predict-the-winner) |
 | [0542-01-matrix](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0542-01-matrix) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1547-minimum-cost-to-cut-a-stick) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ayan-mohd/leetcode-dsa/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Trie
 |  |
 | ------- |
