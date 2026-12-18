@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1921-eliminate-maximum-number-of-monsters](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1921-eliminate-maximum-number-of-monsters) |
+| [2094-finding-3-digit-even-numbers](https://github.com/ayan-mohd/leetcode-dsa/tree/master/2094-finding-3-digit-even-numbers) |
 | [2239-find-closest-number-to-zero](https://github.com/ayan-mohd/leetcode-dsa/tree/master/2239-find-closest-number-to-zero) |
 | [2295-replace-elements-in-an-array](https://github.com/ayan-mohd/leetcode-dsa/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ayan-mohd/leetcode-dsa/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0204-count-primes) |
 | [0869-reordered-power-of-2](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0869-reordered-power-of-2) |
 | [1534-count-good-triplets](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1534-count-good-triplets) |
+| [2094-finding-3-digit-even-numbers](https://github.com/ayan-mohd/leetcode-dsa/tree/master/2094-finding-3-digit-even-numbers) |
 | [2427-number-of-common-factors](https://github.com/ayan-mohd/leetcode-dsa/tree/master/2427-number-of-common-factors) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ayan-mohd/leetcode-dsa/tree/master/3411-maximum-subarray-with-equal-products) |
 | [4024-nearest-available-drone](https://github.com/ayan-mohd/leetcode-dsa/tree/master/4024-nearest-available-drone) |
@@ -112,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0997-find-the-town-judge](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0997-find-the-town-judge) |
 | [1436-destination-city](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1436-destination-city) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
+| [2094-finding-3-digit-even-numbers](https://github.com/ayan-mohd/leetcode-dsa/tree/master/2094-finding-3-digit-even-numbers) |
 | [2295-replace-elements-in-an-array](https://github.com/ayan-mohd/leetcode-dsa/tree/master/2295-replace-elements-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/ayan-mohd/leetcode-dsa/tree/master/3842-toggle-light-bulbs) |
 ## String
@@ -149,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1921-eliminate-maximum-number-of-monsters](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1921-eliminate-maximum-number-of-monsters) |
+| [2094-finding-3-digit-even-numbers](https://github.com/ayan-mohd/leetcode-dsa/tree/master/2094-finding-3-digit-even-numbers) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ayan-mohd/leetcode-dsa/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3842-toggle-light-bulbs](https://github.com/ayan-mohd/leetcode-dsa/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
@@ -292,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0342-power-of-four) |
 | [0486-predict-the-winner](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0486-predict-the-winner) |
+| [2094-finding-3-digit-even-numbers](https://github.com/ayan-mohd/leetcode-dsa/tree/master/2094-finding-3-digit-even-numbers) |
 ## Bit Manipulation
 |  |
 | ------- |
