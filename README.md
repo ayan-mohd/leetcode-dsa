@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1921-eliminate-maximum-number-of-monsters](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1921-eliminate-maximum-number-of-monsters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/ayan-mohd/leetcode-dsa/tree/master/2094-finding-3-digit-even-numbers) |
 | [2239-find-closest-number-to-zero](https://github.com/ayan-mohd/leetcode-dsa/tree/master/2239-find-closest-number-to-zero) |
 | [2295-replace-elements-in-an-array](https://github.com/ayan-mohd/leetcode-dsa/tree/master/2295-replace-elements-in-an-array) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1436-destination-city](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1436-destination-city) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 | [1844-replace-all-digits-with-characters](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ayan-mohd/leetcode-dsa/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/ayan-mohd/leetcode-dsa/tree/master/2409-count-days-spent-together) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ayan-mohd/leetcode-dsa/tree/master/3884-first-matching-character-from-both-ends) |
@@ -206,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1089-duplicate-zeros](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1089-duplicate-zeros) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ayan-mohd/leetcode-dsa/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/ayan-mohd/leetcode-dsa/tree/master/3983-subsequence-after-one-replacement) |
 ## Game Theory
