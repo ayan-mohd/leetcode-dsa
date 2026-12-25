@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0231-power-of-two) |
 | [0279-perfect-squares](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0367-valid-perfect-square) |
@@ -318,4 +319,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0486-predict-the-winner) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
