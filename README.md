@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/ayan-mohd/leetcode-dsa/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ayan-mohd/leetcode-dsa/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/ayan-mohd/leetcode-dsa/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3894-traffic-signal-color](https://github.com/ayan-mohd/leetcode-dsa/tree/master/3894-traffic-signal-color) |
 | [3996-even-number-of-knight-moves](https://github.com/ayan-mohd/leetcode-dsa/tree/master/3996-even-number-of-knight-moves) |
 ## Enumeration
 |  |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2409-count-days-spent-together](https://github.com/ayan-mohd/leetcode-dsa/tree/master/2409-count-days-spent-together) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayan-mohd/leetcode-dsa/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ayan-mohd/leetcode-dsa/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/ayan-mohd/leetcode-dsa/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/ayan-mohd/leetcode-dsa/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
 |  |
@@ -204,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/ayan-mohd/leetcode-dsa/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/ayan-mohd/leetcode-dsa/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/ayan-mohd/leetcode-dsa/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/ayan-mohd/leetcode-dsa/tree/master/3894-traffic-signal-color) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
