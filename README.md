@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0997-find-the-town-judge](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0997-find-the-town-judge) |
 | [1436-destination-city](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1436-destination-city) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
+| [1796-second-largest-digit-in-a-string](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ayan-mohd/leetcode-dsa/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/ayan-mohd/leetcode-dsa/tree/master/2094-finding-3-digit-even-numbers) |
 | [2295-replace-elements-in-an-array](https://github.com/ayan-mohd/leetcode-dsa/tree/master/2295-replace-elements-in-an-array) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/ayan-mohd/leetcode-dsa/tree/master/0205-isomorphic-strings) |
 | [1436-destination-city](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1436-destination-city) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
+| [1796-second-largest-digit-in-a-string](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayan-mohd/leetcode-dsa/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ayan-mohd/leetcode-dsa/tree/master/2053-kth-distinct-string-in-an-array) |
